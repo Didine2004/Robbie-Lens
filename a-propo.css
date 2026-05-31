@@ -1,0 +1,57 @@
+.bordure-a-propo {
+    border-bottom: 1px solid #8e86b5;
+    border-right: 1px solid #8e86b5;
+    padding: 50px;
+}
+
+.titre2-a-propo {
+  margin-top: 30px; 
+  text-align: center; 
+}
+
+.liste-a-propo {
+    margin-top: 30px;
+}
+
+
+
+.h1-page-a-propo {
+    text-align: center; 
+    padding: 15px;
+}
+
+.liste-a-propo {
+  margin-top: 30px;
+}
+
+.tr {
+    text-align: center;
+}
+
+td, 
+th {
+border: 1px solid #a5b4fc;
+padding: 15px;
+}
+
+
+table {
+  color: white;
+  text-align: center;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+td {
+  padding: 80px;
+}
+
+h2 {
+  margin-bottom: 80px;
+}
+
+h1,
+h2 {
+  text-align: center;
+}
